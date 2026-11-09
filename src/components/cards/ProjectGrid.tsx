@@ -4,6 +4,7 @@ import qcucafe from "@/assets/images/qcucafe.jpg";
 import portfolio from "@/assets/images/portfoliosite.png";
 import fwd from "@/assets/images/fwd-portal.png";
 import monetra from "@/assets/images/monetra.png";
+import sfes from "@/assets/images/sfes.png";
 
 type Project = {
   id: number;
@@ -20,6 +21,29 @@ type Project = {
 const projects: Project[] = [
   {
     id: 1,
+    title: "Student-Faculty Evaluation",
+    image: sfes,
+    demoLink: "/demo/sfes",
+    description:
+      "Developed a student-faculty evaluation system designed for Quezon City University to modernize faculty evaluation and academic management processes through a centralized online platform. It features role-based access control, JWT authentication, OTP-verified evaluation sessions, rate limiting, and confidential student feedback, alongside comprehensive registrar and guidance management modules.",
+    projectLink: "https://sfes-frontend.vercel.app/",
+    codeLink: "https://github.com/Solelyy/sfes-springboot",
+    techStack: [
+      "Next.js",
+      "Spring Boot",
+      "Spring Security",
+      "Redis",
+      "Tanstack Query",
+      "TypeScript",
+      "Tailwind CSS",
+      "Shadcn",
+      "PostgreSQL",
+      "Supabase",
+    ],
+    role: "Full-Stack Developer",
+  },
+  {
+    id: 2,
     title: "FWD Employee Portal",
     image: fwd,
     demoLink: "/demo/fwd",
@@ -40,7 +64,7 @@ const projects: Project[] = [
     role: "Frontend Developer & Project Manager",
   },
   {
-    id: 2,
+    id: 3,
     title: "Monetra: Simple Banking System",
     image: monetra,
     description:
@@ -60,7 +84,7 @@ const projects: Project[] = [
     role: "Full-Stack Developer",
   },
   {
-    id: 3,
+    id: 4,
     title: "Portfolio Site",
     image: portfolio,
     description:
@@ -70,7 +94,7 @@ const projects: Project[] = [
     role: "Frontend Developer",
   },
   {
-    id: 4,
+    id: 5,
     title: "CodeCampus: Gamified Coding Platform",
     image: codeCampus,
     demoLink: "/demo/codecampus",
@@ -88,7 +112,7 @@ const projects: Project[] = [
     role: "Full-Stack Developer",
   },
   {
-    id: 5,
+    id: 6,
     title: "QCU Café Inventory & POS",
     image: qcucafe,
     demoLink: "/demo/qcucafe",
