@@ -17,6 +17,9 @@ import intellij from "@/assets/logos/intellij.svg";
 import tailwind from "@/assets/logos/tailwindcss.svg";
 import springboot from "@/assets/logos/springboot.svg";
 import nextjs from "@/assets/logos/nextjs.svg";
+import postgresql from "@/assets/logos/postgresql.svg";
+import docker from "@/assets/logos/docker.svg";
+import postman from "@/assets/logos/postman.svg";
 
 type NormalTech = { type: "normal"; name: string; src: string };
 type GithubTech = {
@@ -38,6 +41,9 @@ const techs: Tech[] = [
   { type: "normal", name: "HTML", src: html },
   { type: "normal", name: "CSS", src: css },
   { type: "normal", name: "MySQL", src: mysqlLogo },
+  { type: "normal", name: "PostgreSQL", src: postgresql },
+  { type: "normal", name: "Docker", src: docker },
+  { type: "normal", name: "Postman", src: postman },
   { type: "normal", name: "Git", src: gitLogo },
   { type: "normal", name: "Figma", src: figma },
   { type: "normal", name: "VS Code", src: vscode },

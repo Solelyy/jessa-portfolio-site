@@ -10,27 +10,33 @@ export default function DemoPage() {
   const projects = [
     {
       id: 1,
-      slug: "fwd",
-      title: "FWD Employee Portal (Coming soon)",
-      video: "/videos/fwd-demo.mp4",
+      slug: "sfes",
+      title: "Student-Faculty Evaluation (Coming soon)",
+      video: "",
     },
     {
       id: 2,
+      slug: "fwd",
+      title: "FWD Employee Portal (Coming soon)",
+      video: "",
+    },
+    {
+      id: 3,
       slug: "monetra",
       title: "Monetra: Simple Banking System",
       video: "/videos/monetra-demo.mp4",
     },
     {
-      id: 3,
+      id: 4,
       slug: "codecampus",
       title: "CodeCampus: Gamified Coding Platform (Coming soon)",
-      video: "/videos/codecampus-demo.mp4",
+      video: "",
     },
     {
-      id: 4,
+      id: 5,
       slug: "qcucafe",
       title: "QCU Café Inventory & POS (Coming soon))",
-      video: "/videos/qcucafe-demo.mp4",
+      video: "",
     },
   ];
 
