@@ -68,7 +68,7 @@ const projects: Project[] = [
     title: "Monetra: Simple Banking System",
     image: monetra,
     description:
-      "Built to practice full-stack development and modern authentication using HTTP-only cookies. Actively under development.",
+      "A personal learning project built to practice Java and Spring Boot, explore backend development concepts, and gain hands-on experience with REST APIs, authentication using HTTP-only cookies, and database integration.",
     demoLink: "/demo/monetra",
     projectLink: "https://monetra-mu.vercel.app/",
     codeLink: "https://github.com/Solelyy/monetra-frontend",
@@ -99,7 +99,7 @@ const projects: Project[] = [
     image: codeCampus,
     demoLink: "/demo/codecampus",
     description:
-      "A gamified coding platform that helps students practice programming through structured activities, automated code evaluation, and leaderboards. I developed the backend REST API using Spring Boot, implemented JWT-based authentication with role-based access, and handled activity and submission management for instructors and students.",
+      "A gamified coding platform where students practice programming through activities, automated evaluation, and leaderboards. Developed backend REST APIs using Spring Boot, implementing JWT authentication, role-based access, and activity and submission management.",
     codeLink: "https://github.com/Solelyy/CodeCampus-Springboot",
     techStack: [
       "Spring Boot",
@@ -117,7 +117,7 @@ const projects: Project[] = [
     image: qcucafe,
     demoLink: "/demo/qcucafe",
     description:
-      " A point-of-sale system with integrated inventory management designed for a small school café. Built during my first year of college, the system automatically tracks sales and deducts inventory items, helping reduce manual stock monitoring and errors.",
+      "A point-of-sale system with integrated inventory management designed for a small school café. Developed during my first year of college, the system automates sales tracking, inventory deductions, and stock monitoring to significantly reduce manual work and errors.",
     codeLink: "https://github.com/Solelyy/QCUCafe",
     techStack: ["Java", "JavaFX", "CSS", "MySQL"],
     role: "Full-Stack Developer",
@@ -126,10 +126,10 @@ const projects: Project[] = [
 
 export default function ProjectGrid() {
   return (
-    <section className="mt-10" id="projects">
+    <section className="mt-8 sm:mt-10" id="projects">
       <p className="text-center text-lg opacity-40">My Projects</p>
 
-      <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6 2xl:grid-cols-4">
+      <div className="mt-5 sm:mt-6 grid grid-cols-1 min-[930px]:grid-cols-2 2xl:grid-cols-4 gap-4 sm:gap-6">
         {projects.map((project) => (
           <ProjectCard key={project.id} {...project} />
         ))}

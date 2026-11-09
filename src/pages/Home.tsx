@@ -9,12 +9,12 @@ import { item } from "@/lib/animations";
 
 export default function Home() {
   return (
-    <main className="flex flex-col gap-4 mt-10 mb-10 md:m-12">
+    <main className="flex flex-col gap-5 mt-8 mb-8 sm:gap-6 sm:mt-10 sm:mb-10 md:m-12">
 
       {/* Profile Section */}
-      <div className="flex flex-col lg:flex-row lg:items-stretch gap-4">
+      <div className="flex flex-col min-[930px]:flex-row min-[930px]:items-stretch gap-4 sm:gap-5">
         <motion.div
-          className="w-full lg:w-3/5 lg:flex-1"
+          className="w-full min-[930px]:w-3/5 min-[930px]:flex-1"
           variants={item}
           initial="hidden"
           whileInView="show"
@@ -23,7 +23,7 @@ export default function Home() {
           <ProfileCard />
         </motion.div>
 
-        <div className="w-full lg:w-2/5 flex flex-col gap-4">
+        <div className="w-full min-[930px]:w-2/5 flex flex-col gap-4">
           <motion.div
             className="flex-1"
             variants={item}
