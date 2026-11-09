@@ -8,8 +8,8 @@ export default function ResumeCard() {
   const [error, setError] = useState(false);
 
   const openResume = () => {
-        setError(false);
-        setIsOpen(true);
+    setError(false);
+    setIsOpen(true);
   };
 
   //disable scroll when modal is open
@@ -19,34 +19,41 @@ export default function ResumeCard() {
     } else {
       document.body.classList.remove("overflow-hidden");
     }
-    return () => document.body.classList.remove("overflow-hidden")
+    return () => document.body.classList.remove("overflow-hidden");
   }, [isOpen]);
 
   return (
     <>
       {/* Resume Card */}
-      <main className="bg-white dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-6 md:p-4 rounded-2xl h-full card-shadow">
-        <p className="text-xs opacity-50">2026 CV</p>
-        <div className="flex justify-between items-center">
-          <p className="text-3xl">Resume</p>
-          <img
-            src={searchIcon}
-            alt="Search icon"
-            className="h-8 cursor-pointer"
+      <section className="bg-white dark:bg-darkCard border border-lightBorder dark:border-darkBorder p-5 sm:p-6 rounded-2xl h-full card-shadow">
+        <div className="flex justify-between items-center gap-4">
+          <div>
+            <p className="text-xs uppercase tracking-wide text-accent font-semibold">
+              2026 CV
+            </p>
+            <p className="text-2xl sm:text-3xl mt-1">Resume</p>
+          </div>
+          <button
+            type="button"
+            aria-label="Open resume"
+            className="h-10 w-10 shrink-0"
             onClick={openResume}
-          />
+          >
+            <img src={searchIcon} alt="" className="h-7" />
+          </button>
         </div>
-      </main>
+      </section>
 
       {/* Modal */}
       {isOpen && (
-        <div className="fixed inset-0 bg-black/70 flex items-center justify-center z-50"
-        onClick={() => setIsOpen(false)}>
-          
-          <div className="bg-white dark:bg-darkCard w-11/12 md:w-4/5 lg:w-3/5 h-4/5 rounded-2xl overflow-hidden relative"
-          onClick={(e) => e.stopPropagation()}
+        <div
+          className="fixed inset-0 bg-black/70 flex items-center justify-center z-50"
+          onClick={() => setIsOpen(false)}
+        >
+          <div
+            className="bg-white dark:bg-darkCard w-11/12 md:w-4/5 lg:w-3/5 h-4/5 rounded-2xl overflow-hidden relative"
+            onClick={(e) => e.stopPropagation()}
           >
-
             {/* Close */}
             <button
               aria-label="Close resume"

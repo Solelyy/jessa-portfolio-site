@@ -4,7 +4,7 @@ import { item } from "@/lib/animations";
 
 export default function Personal () {
 return (
-    <main className="min-h-screen flex flex-col mt-10 mb-10 md:m-12">
+    <main className="min-h-screen flex flex-col mt-8 mb-8 sm:mt-10 sm:mb-10 md:m-12">
        <motion.div
          variants={item}
          initial="hidden"

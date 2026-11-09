@@ -35,26 +35,26 @@ export default function PersonalHero () {
                 ))}
             </div>
 
-            <div className="relative z-10 flex flex-col items-center space-y-6 md:space-y-8">
-                <p className="font-sans-modern font-medium text-4xl md:text-5xl lg:text-6xl text-gray-500 dark:text-gray-400 tracking-tight">
+                <div className="relative z-10 flex flex-col items-center space-y-5 sm:space-y-6 md:space-y-8">
+                    <p className="font-sans-modern font-medium text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-gray-500 dark:text-gray-400 tracking-tight">
                     Hello again,
                 </p>
 
-                <p className="font-sans-modern font-semibold text-4xl md:text-5xl lg:text-6xl text-gray-600 dark:text-gray-300 text-center leading-tight">
+                <p className="font-sans-modern font-semibold text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-gray-600 dark:text-gray-300 text-center leading-tight">
                     you can just call me{" "}
                     <span className="relative inline-block">
-                        <span className="text-accent/70 font-bold font-serif-display text-5xl md:text-6xl lg:text-7xl">
+                        <span className="text-accent/70 font-bold font-serif-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl">
                             Jessa
                         </span>
                         <span className="absolute -bottom-2 left-0 w-full h-1 bg-accent/30 rounded-full" />
                     </span>
                 </p>
                 
-                <div className="mt-4 md:mt-6 flex items-center gap-4 md:gap-5 bg-white/50 dark:bg-white/5 backdrop-blur-sm px-8 py-5 md:px-10 md:py-6 rounded-xl border border-gray-200/50 dark:border-white/10 shadow-sm">
-                    <span className="font-sans-modern text-2xl md:text-4xl lg:text-5xl text-gray-500 dark:text-gray-400">
+                <div className="mt-3 md:mt-6 flex flex-col sm:flex-row items-center gap-2 sm:gap-4 md:gap-5 bg-white/50 dark:bg-white/5 backdrop-blur-sm px-5 py-4 sm:px-7 md:px-10 md:py-6 rounded-xl border border-gray-200/50 dark:border-white/10 shadow-sm w-full max-w-xl">
+                    <span className="font-sans-modern text-xl sm:text-2xl md:text-4xl lg:text-5xl text-gray-500 dark:text-gray-400">
                         Jessa is
                     </span>
-                    <div className="relative h-12 md:h-16 lg:h-20 overflow-hidden flex items-center min-w-[200px] md:min-w-[300px]">
+                    <div className="relative h-10 sm:h-12 md:h-16 lg:h-20 overflow-hidden flex items-center justify-center sm:justify-start min-w-0 w-full sm:min-w-[200px] md:min-w-[300px]">
                         <span 
                             key={activeIndex}
                             className={`font-serif-display italic text-3xl md:text-5xl lg:text-6xl text-accent transition-all duration-300 ${
