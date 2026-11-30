@@ -5,6 +5,7 @@ import portfolio from "@/assets/images/portfoliosite.png";
 import fwd from "@/assets/images/fwd-portal.png";
 import monetra from "@/assets/images/monetra.png";
 import sfes from "@/assets/images/sfes.png";
+import qcmuseum from "@/assets/images/qc-museum.png";
 
 type Project = {
   id: number;
@@ -13,7 +14,7 @@ type Project = {
   description: string;
   demoLink?: string;
   projectLink?: string;
-  codeLink: string;
+  codeLink?: string;
   techStack: string[];
   role: string;
 };
@@ -23,7 +24,6 @@ const projects: Project[] = [
     id: 1,
     title: "Student-Faculty Evaluation",
     image: sfes,
-    demoLink: "/demo/sfes",
     description:
       "Developed a student-faculty evaluation system designed for Quezon City University to modernize faculty evaluation and academic management processes through a centralized online platform. It features role-based access control, JWT authentication, OTP-verified evaluation sessions, rate limiting, and confidential student feedback, alongside comprehensive registrar and guidance management modules.",
     projectLink: "https://sfes-frontend.vercel.app/",
@@ -46,7 +46,6 @@ const projects: Project[] = [
     id: 2,
     title: "FWD Employee Portal",
     image: fwd,
-    demoLink: "/demo/fwd",
     description:
       "Implements secure routing and session-based authentication, integrates with backend APIs for real-time data, and focuses on reusable, type-safe components and scalable UI architecture. Serves as project manager and frontend developer for an employee portal in a construction company, building responsive interfaces for attendance tracking, reimbursements, and cash advance requests with camera and GPS integration, following an evolutionary development model.",
     projectLink: "https://fwd-frontend.vercel.app",
@@ -65,6 +64,16 @@ const projects: Project[] = [
   },
   {
     id: 3,
+    title: "QC Museum",
+    image: qcmuseum,
+    description:
+      "A web platform for Quezon City residents, students, tourists, and cultural enthusiasts to discover museums and cultural institutions. It provides museum information and features to help users explore local heritage, find destinations, and plan visits.",
+    projectLink: "https://qc-museum.vercel.app/",
+    techStack: ["Next.js", "Three.js", "Typescript"],
+    role: "Frontend Developer",
+  },
+  {
+    id: 4,
     title: "Monetra: Simple Banking System",
     image: monetra,
     description:
@@ -84,7 +93,7 @@ const projects: Project[] = [
     role: "Full-Stack Developer",
   },
   {
-    id: 4,
+    id: 5,
     title: "Portfolio Site",
     image: portfolio,
     description:
@@ -94,10 +103,9 @@ const projects: Project[] = [
     role: "Frontend Developer",
   },
   {
-    id: 5,
+    id: 6,
     title: "CodeCampus: Gamified Coding Platform",
     image: codeCampus,
-    demoLink: "/demo/codecampus",
     description:
       "A gamified coding platform where students practice programming through activities, automated evaluation, and leaderboards. Developed backend REST APIs using Spring Boot, implementing JWT authentication, role-based access, and activity and submission management.",
     codeLink: "https://github.com/Solelyy/CodeCampus-Springboot",
@@ -112,10 +120,9 @@ const projects: Project[] = [
     role: "Full-Stack Developer",
   },
   {
-    id: 6,
+    id: 7,
     title: "QCU Café Inventory & POS",
     image: qcucafe,
-    demoLink: "/demo/qcucafe",
     description:
       "A point-of-sale system with integrated inventory management designed for a small school café. Developed during my first year of college, the system automates sales tracking, inventory deductions, and stock monitoring to significantly reduce manual work and errors.",
     codeLink: "https://github.com/Solelyy/QCUCafe",
