@@ -24,7 +24,6 @@ const projects: Project[] = [
     id: 1,
     title: "Student-Faculty Evaluation",
     image: sfes,
-    demoLink: "/demo/sfes",
     description:
       "Developed a student-faculty evaluation system designed for Quezon City University to modernize faculty evaluation and academic management processes through a centralized online platform. It features role-based access control, JWT authentication, OTP-verified evaluation sessions, rate limiting, and confidential student feedback, alongside comprehensive registrar and guidance management modules.",
     projectLink: "https://sfes-frontend.vercel.app/",
