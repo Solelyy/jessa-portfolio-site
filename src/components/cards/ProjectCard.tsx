@@ -9,7 +9,7 @@ type ProjectCardProps = {
   description: string;
   demoLink?: string;
   projectLink?: string;
-  codeLink: string;
+  codeLink?: string;
   techStack: string[];
   role: string;
 };
@@ -179,19 +179,21 @@ export default function ProjectCard({
             </a>
           )}
 
-          <a
-            href={codeLink}
-            target="_blank"
-            rel="noopener noreferrer"
-            className={
-              projectLink || demoLink
-                ? secondaryActionClass
-                : "bg-accent py-2 px-4 rounded-md text-white flex items-center justify-center gap-2 hover:opacity-90 transition flex-1 min-w-0 whitespace-nowrap"
-            }
-          >
-            <FolderCode size={15} />
-            See Code
-          </a>
+          {codeLink && (
+            <a
+              href={codeLink}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={
+                projectLink || demoLink
+                  ? secondaryActionClass
+                  : "bg-accent py-2 px-4 rounded-md text-white flex items-center justify-center gap-2 hover:opacity-90 transition flex-1 min-w-0 whitespace-nowrap"
+              }
+            >
+              <FolderCode size={15} />
+              See Code
+            </a>
+          )}
         </div>
       </div>
     </div>
